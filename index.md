@@ -14,6 +14,8 @@ Third project: digital video story
 
 https://youtu.be/B6Kjuzlk9bc?si=5YCO2EfK6HKgPjao
 
+<img width="743" height="415" alt="Screenshot 2026-12-01 at 10 31 09 AM" src="https://github.com/user-attachments/assets/1c6834f3-e7f6-4cab-a9d1-4c8372d5457c" />
+
 
 Fourth project: circuit progress 
 
