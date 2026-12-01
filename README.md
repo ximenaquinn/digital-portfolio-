@@ -1,2 +1,6 @@
-# digital-portfolio-
-a list of all my work. 
+# digital-portfolio
+
+First project: the Markdown page 
+
+https://ximenaquinn.github.io/markdown-page/
+
