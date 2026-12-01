@@ -7,7 +7,7 @@ https://ximenaquinn.github.io/markdown-page/
 
 Second project: soundscapes 
 
-
+https://soundcloud.com/fernanda-coffin-565504824/fernandas-recording_mixdown?si=8a55b92a8c224540a0c5348373f6b8b8&utm_source=clipboard&utm_medium=text&utm_campaign=social_sharing
 
 
 Third project: digital video story 
