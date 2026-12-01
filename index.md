@@ -28,6 +28,5 @@ https://youtube.com/shorts/-iF2zDaGLtw?feature=share
 
 Fifth project:  machine embroidery 
 
-
-<img width="794" height="1123" alt="hercules" src="https://github.com/user-attachments/assets/b336fc1c-1d45-4778-9e73-74e9c5161cac" />
+<img width="397" height="561.5" alt="hercules" src="https://github.com/user-attachments/assets/b336fc1c-1d45-4778-9e73-74e9c5161cac" />
 
