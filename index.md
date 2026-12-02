@@ -4,13 +4,14 @@
 
 https://ximenaquinn.github.io/markdown-page/
 
-  So, for this Markdown, I decided to talk about how I felt about using Markdown. I was not a fan of using Markdown because it didn't have the most effective way to  make it pretty. I like adding more design to my projects . i love color and making everything look pretty. 
+  So, for this Markdown, I decided to talk about how I felt about using Markdown. I was not a fan of using Markdown because it didn't have the most effective way to  make it pretty. I like adding more design to my projects. I love color and making everything look pretty. I am very picky when I want to do something for it. 
 
   
 **Second project: soundscapes**
 
 https://soundcloud.com/fernanda-coffin-565504824/fernandas-recording_mixdown?si=8a55b92a8c224540a0c5348373f6b8b8&utm_source=clipboard&utm_medium=text&utm_campaign=social_sharing
 
+When I was making this sound recording, I was looking for more of an ASMR kind of sound recording. I was trying to do sounds at home. 
 
 **Third project: digital video story**
 
