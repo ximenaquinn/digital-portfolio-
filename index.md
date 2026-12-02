@@ -1,23 +1,23 @@
 # digital-portfolio
 
-First project: the Markdown page 
+**First project: the Markdown page** 
 
 https://ximenaquinn.github.io/markdown-page/
 
 
-Second project: soundscapes 
+**Second project: soundscapes**
 
 https://soundcloud.com/fernanda-coffin-565504824/fernandas-recording_mixdown?si=8a55b92a8c224540a0c5348373f6b8b8&utm_source=clipboard&utm_medium=text&utm_campaign=social_sharing
 
 
-Third project: digital video story 
+**Third project: digital video story**
 
 https://youtu.be/B6Kjuzlk9bc?si=5YCO2EfK6HKgPjao
 
 <img width="371.5" height="207.5" alt="Screenshot 2026-12-01 at 10 31 09 AM" src="https://github.com/user-attachments/assets/1c6834f3-e7f6-4cab-a9d1-4c8372d5457c" />
 
 
-Fourth project: circuit progress 
+**Fourth project: circuit progress** 
 
 <img width="416.5" height="262.5" alt="Screenshot 2026-12-01 at 10 09 51 AM" src="https://github.com/user-attachments/assets/fd6e5d65-d945-4582-9fee-2968e4bffa10" />
 
@@ -26,7 +26,9 @@ https://makecode.adafruit.com/45937-22871-91929-87831
 https://youtube.com/shorts/-iF2zDaGLtw?feature=share
 
 
-Fifth project:  machine embroidery 
+**Fifth project:  machine embroidery**
 
 <img width="198.5" height="280.75" alt="hercules" src="https://github.com/user-attachments/assets/b336fc1c-1d45-4778-9e73-74e9c5161cac" />
+
+https://youtu.be/MqsUjlmCsKU?si=jwn6K5_eGDFJgtQx
 
