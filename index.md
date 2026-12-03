@@ -28,6 +28,8 @@ https://makecode.adafruit.com/45937-22871-91929-87831
 
 https://youtube.com/shorts/-iF2zDaGLtw?feature=share
 
+So I made the circuit that was a spinning game because I have a hard time with mmy adhd to try and focus on what I want or need. So I started the program, my circuit with the flashing blue light.  I also programmed it to play the song " Paint the Town Blue by Arcane. I had to take the sheet of music and transform all the notes into playable music in Adafruit.  
+
 
 **Fifth project:  machine embroidery**
 
