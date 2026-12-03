@@ -2,7 +2,7 @@
 
 ##  The Markdown page
 
-[Search Google](https://ximenaquinn.github.io/markdown-page/)
+[markdown page](https://ximenaquinn.github.io/markdown-page/)
 
   So, for this Markdown, I decided to talk about how I felt about using Markdown. I was not a fan of using Markdown because it didn't have the most effective way to  make it look pretty. I like adding more design to my projects. I love color and making everything look pretty. I am very picky when I want to do something for it. I enjoy the prettier side of things. I would say that Markdown is a fairly easy website to use, but not the most convenient. What I mostly did for this project was write as you would in Google Docs, but instead of having the italics header and bold, you would have to do that by command. I had read about the Markdown page and how to use it. We learned about the different types of commands that you can do, like ## space is a heading, and it helped me put some things together to make my project better
 
