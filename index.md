@@ -1,3 +1,4 @@
+<img width="415" height="365" alt="Screenshot 2026-12-03 at 10 37 56 AM" src="https://github.com/user-attachments/assets/4cd81353-ee37-43a8-acb1-20935960ef69" />
 # digital-portfolio
 
 ##  The Markdown page
@@ -25,6 +26,9 @@ I had fun making this project because I was having a fun time with my nephews ma
 ## circuit progress: the arcane spinner game
 
 <img width="416.5" height="262.5" alt="Screenshot 2026-12-01 at 10 09 51 AM" src="https://github.com/user-attachments/assets/fd6e5d65-d945-4582-9fee-2968e4bffa10" />
+
+<img width="415" height="365" alt="Screenshot 2026-12-03 at 10 37 56 AM" src="https://github.com/user-attachments/assets/cd5a81ce-e83e-41ee-9969-bc40ccf78030" />
+
 
 [code link](https://makecode.adafruit.com/45937-22871-91929-87831)
 
