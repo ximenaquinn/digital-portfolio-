@@ -19,7 +19,7 @@ https://youtu.be/B6Kjuzlk9bc?si=5YCO2EfK6HKgPjao
 
 <img width="371.5" height="207.5" alt="Screenshot 2026-12-01 at 10 31 09 AM" src="https://github.com/user-attachments/assets/1c6834f3-e7f6-4cab-a9d1-4c8372d5457c" />
 
-I had fun making this project because I was having a fun time with my nephews making this. My sister  allowed my nephews to join me in making this video. My nephew had given me some ideas, showing me what he wanted to do. 
+I had fun making this project because I was having a fun time with my nephews making it. My sister  allowed my nephews to join me in making this video. My nephew gave me some ideas and showed me what he wanted to do. He kept saying, " Aunty Fernanda, please take this shot. So we filmed a dog life to make it seem like a fantasy life and to show the perspective of a dog. Since I thought it was cool and not going to be like the other videos. 
 
 
 **Fourth project: circuit progress** 
@@ -39,4 +39,4 @@ So I made the circuit that was a spinning game because I have a hard time with m
 
 https://youtu.be/MqsUjlmCsKU?si=jwn6K5_eGDFJgtQx
 
-i had made a dog out of shapes 
+I made a dog out of shapes in Inkscape. I was inspired by my dog at home, Hercules. I made it pink because that was my favorite color. So then I put it into InkStitch to make it into an embroidery pattern. 
