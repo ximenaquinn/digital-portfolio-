@@ -9,13 +9,13 @@
   
 ##  soundscapes project: my room ASMR
 
-[Search Google](https://soundcloud.com/fernanda-coffin-565504824/fernandas-recording_mixdown?si=8a55b92a8c224540a0c5348373f6b8b8&utm_source=clipboard&utm_medium=text&utm_campaign=social_sharing)
+[room asmr](https://soundcloud.com/fernanda-coffin-565504824/fernandas-recording_mixdown?si=8a55b92a8c224540a0c5348373f6b8b8&utm_source=clipboard&utm_medium=text&utm_campaign=social_sharing)
 
 When I was making this sound recording, I was looking for more of an ASMR kind of sound recording. I was trying to do sounds at home. I usually watch ASMR because it creates more of a sense of peace, and that's what I wanted to make. It was already 10 pm at night when I recorded the sound, and I didn't wanna be loud because my nephews were in the other room sleeping. I wanted to do things around my room that would make sound. I edited the audio to make the sounds more cohesive, and I made it so it was ASMR of my room. 
 
 ##  Digital video story: a life as a dog
 
-[Search Google](https://youtu.be/B6Kjuzlk9bc?si=5YCO2EfK6HKgPjao)
+[life as a dog](https://youtu.be/B6Kjuzlk9bc?si=5YCO2EfK6HKgPjao)
 
 <img width="371.5" height="207.5" alt="Screenshot 2026-12-01 at 10 31 09 AM" src="https://github.com/user-attachments/assets/1c6834f3-e7f6-4cab-a9d1-4c8372d5457c" />
 
@@ -26,9 +26,9 @@ I had fun making this project because I was having a fun time with my nephews ma
 
 <img width="416.5" height="262.5" alt="Screenshot 2026-12-01 at 10 09 51 AM" src="https://github.com/user-attachments/assets/fd6e5d65-d945-4582-9fee-2968e4bffa10" />
 
-[Search Google](https://makecode.adafruit.com/45937-22871-91929-87831)
+[code link](https://makecode.adafruit.com/45937-22871-91929-87831)
 
-[Search Google](https://youtube.com/shorts/-iF2zDaGLtw?feature=share)
+[circuit video ](https://youtube.com/shorts/-iF2zDaGLtw?feature=share)
 
 So I made the circuit that was a spinning game because I have a hard time with mmy adhd to try and focus on what I want or need. So I started the program, my circuit with the flashing blue light.  I also programmed it to play the song " Paint the Town Blue by Arcane. I had to take the sheet of music and transform all the notes into playable music in Adafruit.  It spins around randomly and has a 1 in 6 chance to land on 1-10. 
 
@@ -37,6 +37,6 @@ So I made the circuit that was a spinning game because I have a hard time with m
 
 <img width="198.5" height="280.75" alt="hercules" src="https://github.com/user-attachments/assets/b336fc1c-1d45-4778-9e73-74e9c5161cac" />
 
-[Search Google](https://youtu.be/MqsUjlmCsKU?si=jwn6K5_eGDFJgtQx)
+[stiching video ](https://youtu.be/MqsUjlmCsKU?si=jwn6K5_eGDFJgtQx)
 
 I made a dog out of shapes in Inkscape. I was inspired by my dog at home, Hercules. I made it pink because that was my favorite color. So then I put it into InkStitch to make it into an embroidery pattern. In the end, my shapes kinda look more like a pony than a dog, but that doesn't matter; the only thing is that I made it. 
