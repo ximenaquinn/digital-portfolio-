@@ -4,14 +4,14 @@
 
 https://ximenaquinn.github.io/markdown-page/
 
-  So, for this Markdown, I decided to talk about how I felt about using Markdown. I was not a fan of using Markdown because it didn't have the most effective way to  make it pretty. I like adding more design to my projects. I love color and making everything look pretty. I am very picky when I want to do something for it. I enjoy the prettier side of things. I would say that Markdown is a fairly easy website to use, but not the most convenient. 
+  So, for this Markdown, I decided to talk about how I felt about using Markdown. I was not a fan of using Markdown because it didn't have the most effective way to  make it look pretty. I like adding more design to my projects. I love color and making everything look pretty. I am very picky when I want to do something for it. I enjoy the prettier side of things. I would say that Markdown is a fairly easy website to use, but not the most convenient. What I mostly did for this project was write as you would in Google Docs, but instead of having the italics header and bold, you would have to do that by command. 
 
   
 **Second project: soundscapes**
 
 https://soundcloud.com/fernanda-coffin-565504824/fernandas-recording_mixdown?si=8a55b92a8c224540a0c5348373f6b8b8&utm_source=clipboard&utm_medium=text&utm_campaign=social_sharing
 
-When I was making this sound recording, I was looking for more of an ASMR kind of sound recording. I was trying to do sounds at home. I usually watch ASMR because it creates more of a sense of peace, and that's what I wanted to make. It was already 10 pm at night when I recorded the sound, and I didn't wanna be loud because my nephews were in the other room sleeping. I wanted to do things around my room that would make sound. 
+When I was making this sound recording, I was looking for more of an ASMR kind of sound recording. I was trying to do sounds at home. I usually watch ASMR because it creates more of a sense of peace, and that's what I wanted to make. It was already 10 pm at night when I recorded the sound, and I didn't wanna be loud because my nephews were in the other room sleeping. I wanted to do things around my room that would make sound. I edited the audio to make the sounds more cohesive, and I made it so it was ASMR of my room. 
 
 **Third project: digital video story**
 
@@ -19,7 +19,7 @@ https://youtu.be/B6Kjuzlk9bc?si=5YCO2EfK6HKgPjao
 
 <img width="371.5" height="207.5" alt="Screenshot 2026-12-01 at 10 31 09 AM" src="https://github.com/user-attachments/assets/1c6834f3-e7f6-4cab-a9d1-4c8372d5457c" />
 
-I had fun making this project because I was having a fun time with my nephews making it. My sister  allowed my nephews to join me in making this video. My nephew gave me some ideas and showed me what he wanted to do. He kept saying, " Aunty Fernanda, please take this shot. So we filmed a dog life to make it seem like a fantasy life and to show the perspective of a dog. Since I thought it was cool and not going to be like the other videos I have done. 
+I had fun making this project because I was having a fun time with my nephews making it. My sister  allowed my nephews to join me in making this video. My nephew gave me some ideas and showed me what he wanted to do. He kept saying, " Aunty Fernanda, please take this shot. So we filmed a dog life to make it seem like a fantasy life and to show the perspective of a dog. Since I thought it was cool and not going to be like the other videos I have done. I was taking video editing this video, and I was having a laugh while watching my nephew acting because he and I were having so much fun trying to capture all the shots to make it seem like it was funny.  he had told me while we were going on the walk, " Hey, Aunty Fernanda, take a video of this and when i did it and looked back at it i relized that we had to take the shot again, and he was like yeah ok and processed to take the shot over and over again until it was good. He was  willing to be the star of this movie and to have all the fun shooting it. I tried getting some with good lighting, but I was fighting against time in some shots. 
 
 
 **Fourth project: circuit progress** 
